@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ROVER | Exploring Pakistan</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400&family=Playfair+Display:wght@400;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="src/styles/main.css">
+    <link rel="stylesheet" href="src/styles/flipbook.css">
+</head>
+
+<body>
+
+    <div class="loader">Loading ROVER...</div>
+
+    <div class="book-container">
+        <div class="book" id="book">
+            <!-- Dynamic pages will be injected here by JS, or we define them explicitly -->
+
+
+            <!-- Page 2: Intro (Left) & Page 3: Islamabad (Right) -->
+            <!-- In strictly stacked 3D flipbook, structure is Page 1 (Front/Back), Page 2 (Front/Back) -->
+            <!-- Back of Page 1 is usually Page 2. Front of Page 2 is Page 3. -->
+
+            <!-- Let's restructure for 3D flip: 
+                 Stack of sheets.
+                 Sheet 1: Front (Cover), Back (Intro - Page 2)
+                 Sheet 2: Front (Islamabad - Page 3), Back (Murree - Page 4)
+                 Sheet 3: Front (Nathia Gali - Page 5), Back (Northern Areas - Page 6)
+                 Sheet 4: Front (Gallery 1), Back (Gallery 2)
+                 ...
+            -->
+
+            <!-- Sheet 1: Cover (Front), Contents (Back) -->
+            <div class="page" style="z-index: 7;">
+                <div class="page-face page-front"
+                    style="background-image: url('src/assets/images/uploaded_image_0_1767964822002.jpg');">
+                    <div class="content-overlay">
+                        <h1>ROVER</h1>
+                        <p class="subtitle">Exploring Pakistan, One Road at a Time</p>
+                        <div style="margin-top: 2rem; font-size: 0.8rem; opacity: 0.7;">Editor: Muhammad Ali</div>
+                    </div>
+                </div>
+                <div class="page-face page-back">
+                    <div class="contents-layout">
+                        <!-- Background decoration or subtle image -->
+                        <img src="src/assets/images/uploaded_image_1_1767964822002.jpg" class="contents-image-overlay"
+                            alt="Decor">
+
+                        <div class="contents-header">
+                            <h1 class="contents-title">CONTENTS</h1>
+                            <p class="contents-editorial">
+                                Pakistan is a land that reveals itself slowly. Its roads don’t rush — they invite. From
+                                historic streets to silent mountain passes, travel here becomes more than movement; it
+                                becomes perspective. Rover documents real journeys, places, and moments shaped by
+                                distance, weather, and time.
+                            </p>
+                        </div>
+
+                        <div class="contents-list">
+                            <div class="content-item">
+                                <span class="item-number">01</span>
+                                <div class="item-details">
+                                    <h3>The Beginning</h3>
+                                    <p class="strong-caption">Every journey starts with intention.</p>
+                                    <p>Lahore sets the tone — layered history, restless energy, and a departure filled
+                                        with curiosity. The road ahead carries questions, not answers.</p>
+                                </div>
+                            </div>
+                            <div class="content-item">
+                                <span class="item-number">02</span>
+                                <div class="item-details">
+                                    <h3>Islamabad</h3>
+                                    <p class="strong-caption">A city designed to breathe.</p>
+                                    <p>Wide roads, quiet corners, and green margins define Islamabad’s balance between
+                                        structure and nature.</p>
+                                </div>
+                            </div>
+                            <div class="content-item">
+                                <span class="item-number">03</span>
+                                <div class="item-details">
+                                    <h3>Murree</h3>
+                                    <p class="strong-caption">Where movement slows.</p>
+                                    <p>Winding roads, mist-covered views, and familiar cold air turn travel into feeling
+                                        rather than destination.</p>
+                                </div>
+                            </div>
+                            <div class="content-item">
+                                <span class="item-number">04</span>
+                                <div class="item-details">
+                                    <h3>Nathia Gali</h3>
+                                    <p class="strong-caption">Stillness has a sound here.</p>
+                                    <p>Tall pines, empty paths, and cooler skies offer reflection.</p>
+                                </div>
+                            </div>
+                            <div class="content-item">
+                                <span class="item-number">05</span>
+                                <div class="item-details">
+                                    <h3>Northern Areas</h3>
+                                    <p class="strong-caption">The road disappears into scale.</p>
+                                    <p>Raw landscapes, unpredictable weather, and vast horizons remind travelers how
+                                        small they are.</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="contents-footer">
+                            Editor — Muhammad Ali
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Sheet 2: Islamabad (Front), Murree (Back) -->
+            <div class="page" style="z-index: 6;">
+                <div class="page-face page-front"
+                    style="background-image: url('src/assets/images/uploaded_image_2_1767964822002.jpg');">
+                    <div class="editorial-text pos-bottom-left">
+                        <p>A city designed to breathe.</p>
+                    </div>
+                </div>
+                <div class="page-face page-back"
+                    style="background-image: url('src/assets/images/uploaded_image_3_1767964822002.jpg');">
+                    <div class="editorial-text pos-top-right">
+                        <p>The road doesn’t ask where you’re going.</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Sheet 3: Nathia Gali (Front), Northern Areas (Back) -->
+            <div class="page" style="z-index: 5;">
+                <div class="page-face page-front"
+                    style="background-image: url('src/assets/images/sheet_3_replacement.jpg');">
+                    <div class="editorial-text pos-center">
+                        <p>Silence speaks louder in the north.</p>
+                    </div>
+                </div>
+                <div class="page-face page-back"
+                    style="background-image: url('src/assets/images/uploaded_image_0_1767964967908.jpg');">
+                    <div class="editorial-text pos-bottom-right">
+                        <p>The road disappears into scale.</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Sheet 4: Valley Views 1 (Front), Valley Views 2 (Back) -->
+            <div class="page" style="z-index: 4;">
+                <div class="page-face page-front"
+                    style="background-image: url('src/assets/images/uploaded_image_1_1767964967908.jpg');">
+                    <div class="editorial-text pos-top-left">
+                        <p>Some places slow you down on purpose.</p>
+                    </div>
+                </div>
+                <div class="page-face page-back"
+                    style="background-image: url('src/assets/images/uploaded_image_2_1767964967908.jpg');">
+                    <div class="editorial-text pos-bottom-left">
+                        <p>Raw landscapes remind us how small we are.</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Sheet 5: Valley Views 3 (Front), Valley Views 4 (Back) -->
+            <div class="page" style="z-index: 3;">
+                <div class="page-face page-front"
+                    style="background-image: url('src/assets/images/uploaded_image_3_1767964967908.jpg');">
+                    <div class="editorial-text pos-center">
+                        <p>Mist-covered views turn travel into feeling.</p>
+                    </div>
+                </div>
+                <div class="page-face page-back"
+                    style="background-image: url('src/assets/images/uploaded_image_4_1767964967908.jpg');">
+                    <div class="editorial-text pos-top-right">
+                        <p>Stillness has a sound here.</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Sheet 6: Road Ends 1 (Front), Road Ends 2 (Back) -->
+            <div class="page" style="z-index: 2;">
+                <div class="page-face page-front"
+                    style="background-image: url('src/assets/images/uploaded_image_0_1767965009157.jpg');">
+                    <div class="editorial-text pos-bottom-right">
+                        <p>Every journey starts with intention.</p>
+                    </div>
+                </div>
+                <div class="page-face page-back"
+                    style="background-image: url('src/assets/images/uploaded_image_1_1767965009157.jpg');">
+                    <div class="editorial-text pos-top-left">
+                        <p>The north begins here.</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Sheet 7: Final Images (Front/Back) -->
+            <div class="page" style="z-index: 1;">
+                <div class="page-face page-front"
+                    style="background-image: url('src/assets/images/uploaded_image_2_1767965009157.jpg');">
+                    <div class="editorial-text pos-center">
+                        <p>Travel becomes perspective.</p>
+                    </div>
+                </div>
+                <div class="page-face page-back"
+                    style="background:#1a1a1a; color:white; display:flex; justify-content:center; align-items:center;">
+                    <div style="text-align:center;">
+                        <h2>ROVER</h2>
+                        <p>Thank you for traveling.</p>
+                    </div>
+                </div>
+            </div>
+
+
+        </div>
+    </div>
+
+    <div style="position:fixed; bottom: 20px; right: 20px; color:white; opacity:0.5; font-size: 0.8rem;">
+        Click right/left of book or use Arrow Keys
+    </div>
+
+    <script src="src/scripts/flipbook.js"></script>
+    <script src="src/scripts/main.js"></script>
+</body>
+
+</html>

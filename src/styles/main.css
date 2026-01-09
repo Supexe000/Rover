@@ -1,0 +1,130 @@
+:root {
+    --bg-color: #1a1a1b;
+    /* Dark stone */
+    --text-color: #e0e0e0;
+    --accent-color: #d4a373;
+    /* Earth tone */
+    --page-width: 450px;
+    --page-height: 650px;
+    --font-heading: 'Playfair Display', serif;
+    --font-body: 'Inter', sans-serif;
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    margin: 0;
+    padding: 0;
+    width: 100vw;
+    height: 100vh;
+    overflow: hidden;
+    background-color: #2c3e50;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: 'Inter', sans-serif;
+    /* Add generated background */
+    background: url('../assets/images/magazine_background.jpg') no-repeat center center fixed;
+    background-size: cover;
+}
+
+/* Positioning classes for editorial text */
+.pos-top-left {
+    top: 10%;
+    left: 10%;
+    text-align: left;
+}
+
+.pos-top-right {
+    top: 10%;
+    right: 10%;
+    text-align: right;
+}
+
+.pos-bottom-left {
+    bottom: 10%;
+    left: 10%;
+    text-align: left;
+}
+
+.pos-bottom-right {
+    bottom: 10%;
+    right: 10%;
+    text-align: right;
+}
+
+.pos-center {
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    text-align: center;
+}
+
+.editorial-text {
+    font-family: 'Playfair Display', serif;
+    font-size: 2.5rem;
+    font-weight: 400;
+    letter-spacing: 0.02em;
+    color: rgba(255, 255, 255, 0.95);
+    text-shadow: 0 4px 20px rgba(0, 0, 0, 0.4);
+    pointer-events: none;
+    /* Let clicks pass through to page */
+    position: absolute;
+    /* Vital for positioning */
+    width: 80%;
+    /* Prevent text from hitting edges exactly */
+}
+
+.editorial-text p {
+    margin: 0;
+    line-height: 1.2;
+}
+
+/* Subtle overlay to ensure text readability if needed per image, 
+   but user asked for text to feel part of image. 
+   We will rely on text-shadow and specific placement. */
+.book-container {
+    perspective: 1500px;
+    width: calc(var(--page-width) * 2);
+    height: var(--page-height);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+}
+
+/* Mobile Responsiveness */
+@media (max-width: 950px) {
+    :root {
+        --page-width: 90vw;
+        --page-height: 130vw;
+    }
+
+    .book-container {
+        width: 100vw;
+        height: 100vh;
+        perspective: none;
+        /* Flat on mobile usually easier, or slide, but we will try flip */
+    }
+}
+
+.loader {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    font-family: var(--font-heading);
+    font-size: 1.5rem;
+    opacity: 0;
+    animation: fadeIn 1s forwards;
+}
+
+@keyframes fadeIn {
+    to {
+        opacity: 1;
+    }
+}
